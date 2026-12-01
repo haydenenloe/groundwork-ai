@@ -1,6 +1,6 @@
 import type { ReactNode } from "react"
 import HomeEffects from "./HomeEffects"
-import { bookingAnchor, priceContent } from "@/lib/gw-config"
+import { bookingAnchor } from "@/lib/gw-config"
 import { homeFontClassName } from "@/lib/fonts"
 import "./home.css"
 
@@ -75,7 +75,10 @@ const FAQS: Array<{ q: string; a?: string; open?: boolean }> = [
     q: 'What exactly counts as "live in 30 days"?',
     a: 'In week one we write acceptance criteria together: what the system does, on what data, and how we\'ll know it works. "Live" means it meets those criteria in your production environment. If it doesn\'t within 30 days, I keep working at no extra fee until it does.',
   },
-  { q: "How does pricing work?" },
+  {
+    q: "How does pricing work?",
+    a: "There isn't a published rate. We scope it to the system on a call.",
+  },
   {
     q: "Why a retainer instead of a fixed-price project?",
     a: "When you're replacing a real production process, the full scope rarely fits in a spec written up front. A retainer lets the first system ship fast and the next one start right away. If you do have one clearly defined workflow, a fixed-scope Build Sprint is an option.",
@@ -95,8 +98,6 @@ const FAQS: Array<{ q: string; a?: string; open?: boolean }> = [
 ]
 
 export default function HomePage() {
-  const price = priceContent()
-
   return (
     <div id="gw-home" className={`gw ${homeFontClassName}`}>
       <HomeEffects />
@@ -336,13 +337,7 @@ export default function HomePage() {
                     <tr>
                       <td>Monthly cost</td>
                       <td data-l="Freelancer / agency">Low upfront, plus repair work as needed</td>
-                      {price.showPrice ? (
-                        <td data-l="Groundwork" className={cn("us")}>
-                          <span>{price.label}</span>, prepaid
-                        </td>
-                      ) : (
-                        <td data-l="Groundwork" className={cn("us")}>{price.compareCell}</td>
-                      )}
+                      <td data-l="Groundwork" className={cn("us")}>Scoped on a call</td>
                       <td data-l="In-house hire">$15k–25k / month fully loaded</td>
                     </tr>
                   </tbody>
@@ -380,18 +375,9 @@ export default function HomePage() {
                 </ul>
               </div>
               <div className={cn("oc-side")}>
-                <div className={cn("price", !price.showPrice && "hidden")}>
-                  <div className={cn("lbl")}>Investment</div>
-                  {price.showPrice ? (
-                    <div className={cn("amt")}>
-                      {price.prefix ? <small className={cn("from")}>{price.prefix}</small> : null}
-                      <span>{price.price}</span>
-                      <small>{price.per}</small>
-                    </div>
-                  ) : (
-                    <div className={cn("amt")}>{price.hiddenText}</div>
-                  )}
-                  <div className={cn("terms")}>{price.terms}</div>
+                <div className={cn("contact")}>
+                  <div className={cn("lbl")}>Contact</div>
+                  <p>One process, on a 30-minute call.</p>
                 </div>
                 <div className={cn("guar")}>
                   <div className={cn("lbl")}>◆ The guarantee</div>
@@ -399,7 +385,7 @@ export default function HomePage() {
                   <small>Full terms in the Scope of Work.</small>
                 </div>
                 <BookLink className={cn("btn btn-primary")}>
-                  Book a discovery call <span className={cn("arr")}>→</span>
+                  Contact us <span className={cn("arr")}>→</span>
                 </BookLink>
                 <div className={cn("cap")}><i />I take on one new install at a time</div>
               </div>
@@ -574,7 +560,7 @@ export default function HomePage() {
               {FAQS.map((item) => (
                 <details key={item.q} open={item.open}>
                   <summary>{item.q}</summary>
-                  <p>{item.q === "How does pricing work?" ? price.faq : item.a}</p>
+                  <p>{item.a}</p>
                 </details>
               ))}
             </div>

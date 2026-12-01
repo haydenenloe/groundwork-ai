@@ -140,12 +140,8 @@ background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font
 .gw .gw-incl li::before{content:"";width:14px;height:14px;margin-top:4px;border-radius:4px;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
 .gw .gw-incl li small{display:block;color:#a99f90;font-size:13px}
 .gw .gw-oc-side{padding:44px 40px 40px;display:flex;flex-direction:column;gap:26px}
-.gw .gw-price .gw-lbl{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#a99f90;margin-bottom:10px}
-.gw .gw-price .gw-amt{font:400 64px/1 var(--serif);color:#fff;letter-spacing:-.03em}
-.gw .gw-price .gw-amt small{font:500 16px var(--sans);color:#a99f90;letter-spacing:0;margin-left:6px}
-.gw .gw-price .gw-amt small.gw-from{margin:0 10px 0 0;font-size:18px;color:#c9bfb0;vertical-align:.9em}
-.gw .gw-price .gw-terms{font-size:14px;color:#c9bfb0;margin-top:12px;line-height:1.5}
-.gw .gw-price.gw-hidden .gw-amt{font-size:30px;line-height:1.2}
+.gw .gw-contact .gw-lbl{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#a99f90;margin-bottom:10px}
+.gw .gw-contact p{font-size:15.5px;color:#c9bfb0;line-height:1.5;max-width:28ch}
 .gw .gw-guar{border:1px solid rgba(143,163,238,.4);background:rgba(59,91,219,.12);border-radius:14px;padding:22px 22px 20px}
 .gw .gw-guar .gw-lbl{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#8FA3EE;margin-bottom:10px;display:flex;align-items:center;gap:8px}
 .gw .gw-guar p{font:400 19px/1.4 var(--serif);color:#fff}
@@ -269,7 +265,6 @@ background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font
   .gw .gw-ba{grid-template-columns:1fr}.gw .gw-ba-col{border-right:0;border-bottom:1px solid var(--line)}.gw .gw-ba-col:last-child{border-bottom:0}
   .gw .gw-incl{grid-template-columns:1fr}
   .gw .gw-oc-main,.gw .gw-oc-side{padding:30px 24px}
-  .gw .gw-price .gw-amt{font-size:52px}
   .gw .gw-paths{grid-template-columns:1fr}.gw .gw-paths > div{border-right:0;border-bottom:1px solid rgba(255,255,255,.1)}.gw .gw-paths > div:last-child{border-bottom:0}
   .gw .gw-steps{grid-template-columns:1fr}
   .gw .gw-fit-card{padding:28px 22px}
