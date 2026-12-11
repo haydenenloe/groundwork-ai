@@ -362,7 +362,7 @@ export default function HomePage() {
             <div className={cn("offer-card rv")}>
               <div className={cn("oc-main")}>
                 <h3>What&apos;s included</h3>
-                <p>Embedded about two days a week. One continuous build lane: the first system ships in month one, the next one starts right after.</p>
+                <p>One continuous build lane: the first system ships in month one, the next one starts right after. Scoped to the system, not to a set number of hours.</p>
                 <ul className={cn("incl")}>
                   {INCLUDED.map(([title, detail]) => (
                     <li key={title}>
