@@ -77,11 +77,11 @@ const FAQS: Array<{ q: string; a?: string; open?: boolean }> = [
   },
   {
     q: "How does pricing work?",
-    a: "There isn't a published rate. We scope it to the system on a call.",
+    a: "There isn't a published rate. The monthly plan is billed monthly in advance with a three-month minimum. Single builds are fixed-price, sized by the diagnostic. We scope it on a call.",
   },
   {
     q: "Why a retainer instead of a fixed-price project?",
-    a: "When you're replacing a real production process, the full scope rarely fits in a spec written up front. A retainer lets the first system ship fast and the next one start right away. If you do have one clearly defined workflow, a fixed-scope Build Sprint is an option.",
+    a: "When you're replacing a real production process, the full scope rarely fits in a spec written up front. A monthly plan lets the first system ship fast and the next one start right away. If you do have one clearly defined workflow, a fixed-price single build is an option.",
   },
   {
     q: "Do we need to be technical?",
@@ -93,7 +93,7 @@ const FAQS: Array<{ q: string; a?: string; open?: boolean }> = [
   },
   {
     q: "What happens after the first 90 days?",
-    a: "You can keep the build lane running month to month for the next system. You can also step down to a lighter maintenance plan or stop. Everything built stays yours either way.",
+    a: "After the three-month minimum, the plan runs month to month with 30 days' notice. You can keep the build lane going, step down to a lighter maintenance plan, or stop. Everything built stays yours either way.",
   },
 ]
 
@@ -355,7 +355,7 @@ export default function HomePage() {
                 <h2 style={{ marginTop: 20 }}>The 30-Day <em>System Install.</em></h2>
               </div>
               <p className={cn("lede")}>
-                A monthly engagement with one main commitment: a production back-office system running in your business within the first month, with the same engineer staying on afterward.
+                A monthly plan with a three-month minimum and one main commitment: a production back-office system running in your business within the first month, then the next one, built by the same engineer.
               </p>
             </div>
 
@@ -381,7 +381,7 @@ export default function HomePage() {
                 </div>
                 <div className={cn("guar")}>
                   <div className={cn("lbl")}>◆ The guarantee</div>
-                  <p>Your first system is live against the written acceptance criteria within 30 days, or work continues at no extra fee until it is.</p>
+                  <p>Your first system is live against the written acceptance criteria within 30 days of access being in place, or work continues at no extra fee until it is.</p>
                   <small>Full terms in the Scope of Work.</small>
                 </div>
                 <BookLink className={cn("btn btn-primary")}>
@@ -394,12 +394,12 @@ export default function HomePage() {
             <div className={cn("paths rv")}>
               <div className={cn("pl")}>Other ways in</div>
               <div>
-                <h4>AI Operations Audit</h4>
-                <p>Not ready to commit? Two weeks of interviews and an ROI-ranked roadmap. Guaranteed to surface value worth 3× the fee, or it&apos;s refunded.</p>
+                <h4>Ops Diagnostic</h4>
+                <p>Not ready for a monthly plan? Two to three weeks of interviews and a look at your real data, ending in a priced plan with build options sized to what we find. The fee is credited toward the build.</p>
               </div>
               <div>
-                <h4>Build Sprint</h4>
-                <p>One clearly defined workflow, fixed scope and fixed price, with a written delivery guarantee. It can roll into the Install afterward.</p>
+                <h4>Single build</h4>
+                <p>One clearly defined system at a fixed price set by the diagnostic, with the same 30-day guarantee. It can roll into the monthly plan afterward.</p>
               </div>
             </div>
           </div>
